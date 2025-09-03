@@ -1,0 +1,28 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/* The buttons made out of a div with an onclick */
+.divButton {
+    text-align: center;
+    padding: 1%;
+    text-decoration: none;
+    border-radius: 10px;
+    outline-style: solid;
+    outline-width: 3px;
+    outline-color: black;
+    cursor:pointer;
+}
+
+.gridTile {
+    background-color: purple;
+    width: 100%;
+    height: 100%;
+}
+
+.gridElement {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    width: 1000px;
+}
